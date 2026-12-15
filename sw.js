@@ -1,6 +1,6 @@
 // Keeps the app shell so it opens with no internet, and shows push notifications.
 // Paths are relative to this file, so the app works from any folder (e.g. /heating-app/).
-const CACHE = 'heating-v3';
+const CACHE = 'heating-v4';
 const SHELL = ['./', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/apple-touch-icon.png'];
 
 self.addEventListener('install', (e) => {
